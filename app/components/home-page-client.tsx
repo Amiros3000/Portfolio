@@ -49,7 +49,7 @@ const experience = [
     location: "Mississauga, ON",
     period: "Nov 2017 – Present",
     bullets: [
-      "Run daily operations and scheduling for a 13-person team, promoted from Clerk in June 2025.",
+      "Run daily operations and scheduling for the deli team, promoted from Clerk in June 2025.",
       "Primary escalation contact through high-volume, time-sensitive shifts.",
       "Built a scheduling app for the deli team: a one-week grid with auto-build, exported as a WhatsApp picture or PDF.",
       "Worked here throughout a full-time engineering degree.",
@@ -771,12 +771,6 @@ export default function HomePageClient({
             </li>
           ))}
         </ul>
-
-        <p className="mt-5 max-w-2xl font-mono text-[0.75rem] leading-[1.7] text-muted">
-          Currently learning: AWS, Kubernetes. Also familiar with Ladder Logic,
-          IT/OT networking, and electromechanical systems from Computer and
-          Electromechanical Engineering studies.
-        </p>
       </Section>
 
       {/* ── Contact ── */}

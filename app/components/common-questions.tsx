@@ -12,9 +12,10 @@ import { MessageCircleQuestion, X } from "lucide-react";
   Standing corrections, do not reintroduce:
    - KonnectTaps: Amir was FRONTEND, three developers total, 100+ SIGNUPS
      (not active users), wound down May 2026. Payments were the CEO's work.
-   - VamoKora: never state a player count (it grows, and other crews exist).
+   - VamoKora: one live crew of "about 40 players" (approved 6 Dec 2026).
+     Never an exact count, and never more than one crew.
      Its service worker is an offline FALLBACK, never "offline support".
-   - No Express anywhere; backend is Next.js API routes and FastAPI.
+   - No Express and no FastAPI anywhere; backend is Next.js API routes.
 */
 const questions = [
   {
@@ -23,7 +24,7 @@ const questions = [
   },
   {
     q: "What is VamoKora?",
-    a: "A pickup soccer app for real crews: RSVPs, fair team drafts, cost splitting, and player ratings. It has run real weekly games since June 2026 and has been live on the App Store since December 2026. Built on Next.js, TypeScript, PostgreSQL, and Prisma.",
+    a: "A pickup soccer app my own crew of about 40 players uses every week: RSVPs, fair team drafts, cost splitting, and player ratings. It has run real weekly games since June 2026 and has been live on the App Store since December 2026. Built on Next.js, TypeScript, PostgreSQL, and Prisma.",
   },
   {
     q: "What did you do at KonnectTaps?",
@@ -31,11 +32,11 @@ const questions = [
   },
   {
     q: "What's your stack?",
-    a: "TypeScript, Next.js, React, PostgreSQL, and Python, plus Prisma, FastAPI, Docker, and Vercel. The Stack section below has the full list.",
+    a: "TypeScript, React, Next.js, Node.js, and PostgreSQL, plus Prisma, React Native (Expo), Docker, and Vercel. The Stack section below has the full list.",
   },
   {
     q: "Have you led people?",
-    a: "Yes. At Marché Adonis I run daily operations and scheduling for a 13-person team, after a promotion from Clerk.",
+    a: "Yes. At Marché Adonis I run daily operations and scheduling for the deli team, after a promotion from Clerk.",
   },
   {
     q: "Where did you study?",

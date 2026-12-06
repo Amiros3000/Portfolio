@@ -6,37 +6,49 @@
  * since-removed admin panel). The two drifted apart — Swift was in one and not the other —
  * so the flat one was removed. Edit skills here, in code, and only here.
  *
- * Rule: list only what you would take questions on in an interview. Swift is
- * deliberately absent: FootyTracker's Swift is AI-assisted, as its copy says.
+ * Rule: list only what you would take questions on in an interview. The list
+ * matches the résumé's, minus Swift: FootyTracker's Swift is AI-assisted, as
+ * its copy says. Java, Bash, FastAPI, MySQL, Nginx and Linux were removed on
+ * 6 Dec 2026 for the same reason. Do not reintroduce them.
  */
 export type SkillCategory = { label: string; skills: string[] };
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     label: "Languages",
-    skills: ["JavaScript (ES6+)", "TypeScript", "Python", "Java", "SQL", "Bash"],
+    skills: ["TypeScript", "JavaScript (ES6+)", "Python", "SQL"],
   },
   {
     label: "Frontend",
     skills: [
       "React",
-      "Next.js (App Router/RSC)",
-      "Tailwind",
-      "PWA (Web Push, installable)",
+      "Next.js (App Router, RSC)",
+      "React Native (Expo)",
+      "Tailwind CSS",
+      "HTML5/CSS3",
     ],
   },
   {
-    // Express removed — backend work is Next.js API routes and FastAPI.
     label: "Backend",
-    skills: ["Node.js", "FastAPI", "PostgreSQL", "Prisma", "MySQL"],
+    skills: [
+      "Node.js",
+      "REST API design",
+      "PostgreSQL (Neon)",
+      "Prisma ORM",
+      "Custom session auth",
+    ],
   },
   {
-    label: "Testing & observability",
-    skills: ["Vitest", "Sentry"],
-  },
-  {
-    label: "Infrastructure",
-    skills: ["Docker", "GitHub Actions", "Git/GitHub", "Vercel", "Linux/Ubuntu", "Nginx"],
+    label: "Tools",
+    skills: [
+      "Git/GitHub",
+      "GitHub Actions (CI/CD)",
+      "Vercel",
+      "Docker",
+      "Sentry",
+      "Vitest",
+      "Claude Code (daily use)",
+    ],
   },
 ];
 

@@ -1,13 +1,13 @@
 {
   "hero": {
-    "subheadline": "Computer Engineering graduate (York, 2025). Founder and developer of VamoKora, a live app on the App Store that my own crew uses every week for RSVPs, fair team drafts, cost splitting, and player ratings.",
+    "subheadline": "Computer Engineering graduate (York, 2025). Founder and developer of VamoKora, a live app on the App Store that my own crew of about 40 players uses every week for RSVPs, fair team drafts, cost splitting, and player ratings.",
     "resumeUrl": "/resume.pdf"
   },
   "projects": [
     {
       "title": "VamoKora",
       "stack": "Next.js 16 / TypeScript / PostgreSQL / Prisma / Expo (React Native)",
-      "description": "Pickup-soccer coordination for my own crew: RSVPs, team drafting, cost splitting, and player ratings. Running real weekly games since June 2026, and live on the App Store since December 2026.",
+      "description": "Pickup-soccer coordination for my own crew of about 40 players: RSVPs, team drafting, cost splitting, and player ratings. Running real weekly games since June 2026, and live on the App Store since December 2026.",
       "href": "https://vamokora.com",
       "hrefLabel": "Live",
       "secondaryHref": "https://apps.apple.com/ca/app/vamokora/id6821065798",
