@@ -610,6 +610,10 @@ export default function HomePageClient({
           ))}
         </div>
 
+        <p className="mt-4 font-mono text-[0.6875rem] text-muted">
+          Screens show a demo crew with made-up players, not my own crew.
+        </p>
+
         <h3 id="matchday" className="meta mt-14 scroll-mt-24 text-accent-ink">
           A matchday, start to finish
         </h3>
