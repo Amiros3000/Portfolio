@@ -91,21 +91,21 @@ export function MatchdayStrip({ steps }: { steps: MatchdayStep[] }) {
     <ol
       ref={ref}
       data-state={state}
-      className="matchday mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-5"
+      className="matchday mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-5"
     >
       {steps.map((step, index) => (
         <li
           key={step.minute}
-          className="border-t-2 border-accent-ink/60 pt-3"
+          className="grid grid-cols-[3rem_minmax(0,1fr)] gap-x-2 border-t-2 border-accent-ink/60 pt-3 sm:block"
           style={{ "--step": index } as React.CSSProperties}
         >
-          <p className="font-mono text-sm font-medium text-accent-ink">
+          <p className="row-span-2 font-mono text-sm font-medium text-accent-ink">
             {step.minute}
           </p>
-          <h4 className="mt-1 font-sans text-sm font-semibold text-foreground">
+          <h4 className="font-sans text-sm font-semibold text-foreground sm:mt-1">
             {step.title}
           </h4>
-          <p className="mt-1.5 text-[0.8125rem] leading-relaxed text-muted">
+          <p className="mt-1 text-[0.8125rem] leading-relaxed text-muted sm:mt-1.5">
             {step.body}
           </p>
         </li>

@@ -583,16 +583,23 @@ export default function HomePageClient({
         </dl>
 
         <h3 className="meta mt-14 text-accent-ink">In the app</h3>
-        <div className="mt-6 grid gap-6 sm:grid-cols-3">
+        {/* Phones: one swipeable row, so three tall screenshots don't stack into
+            ~2,500px of scrolling. sm and up: the original three-column grid. */}
+        <div
+          tabIndex={0}
+          role="group"
+          aria-label="VamoKora screenshots"
+          className="-mx-5 mt-6 flex snap-x snap-mandatory scroll-px-5 gap-4 overflow-x-auto px-5 pb-2 sm:mx-0 sm:grid sm:grid-cols-3 sm:gap-6 sm:overflow-visible sm:px-0 sm:pb-0"
+        >
           {footpalShots.map((shot) => (
-            <figure key={shot.src}>
+            <figure key={shot.src} className="w-[62%] shrink-0 snap-start sm:w-auto">
               <div className="overflow-hidden border border-line bg-surface">
                 <Image
                   src={shot.src}
                   alt={shot.alt}
                   width={780}
                   height={1688}
-                  sizes="(min-width: 640px) 33vw, 100vw"
+                  sizes="(min-width: 640px) 33vw, 62vw"
                   className="h-auto w-full"
                 />
               </div>
