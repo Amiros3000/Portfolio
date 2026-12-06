@@ -36,8 +36,9 @@ const experience = [
     href: "https://konnecttaps.com",
     period: "Jan 2024 – May 2026",
     bullets: [
-      "Built the frontend for a digital business card platform in React and Next.js, from component work through to the shipped product.",
-      "Worked alongside two other developers on scope and product direction.",
+      "Built the frontend from the ground up in React and Next.js for an NFC digital business card platform, on a three-developer team.",
+      "Built the page editor: the UI and interactive flows users design and preview their card pages with.",
+      "Built a custom navigation guard by patching the History API to intercept anchor clicks and popstate/beforeunload events, replacing the browser's native prompt with an in-app warning.",
       "The platform reached 100+ signups. It wound down in May 2026.",
     ],
   },
@@ -50,6 +51,7 @@ const experience = [
     bullets: [
       "Run daily operations and scheduling for a 13-person team, promoted from Clerk in June 2025.",
       "Primary escalation contact through high-volume, time-sensitive shifts.",
+      "Built a scheduling app for the deli team: a one-week grid with auto-build, exported as a WhatsApp picture or PDF.",
       "Worked here throughout a full-time engineering degree.",
     ],
   },
@@ -455,6 +457,7 @@ export default function HomePageClient({
           <h3 className="display text-3xl text-foreground sm:text-4xl">
             {flagship?.title}
           </h3>
+          <div className="flex flex-wrap items-baseline gap-x-5 gap-y-2">
           {flagship?.href ? (
             <a
               href={flagship.href}
@@ -466,6 +469,18 @@ export default function HomePageClient({
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
           ) : null}
+          {flagship?.secondaryHref ? (
+            <a
+              href={flagship.secondaryHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkStyle}
+            >
+              {flagship.secondaryHrefLabel || "Open"}
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
+          ) : null}
+          </div>
         </div>
 
         <p className="prose-body mt-5 max-w-2xl text-muted">
@@ -595,7 +610,8 @@ export default function HomePageClient({
 
         <p className="mt-10 border-t border-line pt-4 font-mono text-[0.75rem] text-muted">
           Counts read from VamoKora&apos;s source by its own CI, refreshed
-          daily.
+          daily. I build with an AI coding assistant; its code is reviewed and
+          tested before it merges.
         </p>
       </Section>
 

@@ -23,7 +23,7 @@ const questions = [
   },
   {
     q: "What is VamoKora?",
-    a: "A pickup soccer app for real crews: RSVPs, fair team drafts, cost splitting, and player ratings. It has run real weekly games since June 2026, on Next.js, TypeScript, PostgreSQL, and Prisma.",
+    a: "A pickup soccer app for real crews: RSVPs, fair team drafts, cost splitting, and player ratings. It has run real weekly games since June 2026 and has been live on the App Store since December 2026. Built on Next.js, TypeScript, PostgreSQL, and Prisma.",
   },
   {
     q: "What did you do at KonnectTaps?",

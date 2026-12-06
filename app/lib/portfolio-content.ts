@@ -154,7 +154,7 @@ export function normalizePortfolioContent(input: unknown): PortfolioContent {
       subheadline: cleanString(
         hero.subheadline,
         DEFAULT_PORTFOLIO_CONTENT.hero.subheadline,
-        180,
+        260,
       ),
       resumeUrl: cleanString(hero.resumeUrl, DEFAULT_PORTFOLIO_CONTENT.hero.resumeUrl, 260),
     },

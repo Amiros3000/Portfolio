@@ -96,6 +96,7 @@ export const footpalStack = [
   "TypeScript",
   "PostgreSQL (Neon)",
   "Prisma",
+  "Expo (React Native)",
   "Web Push",
   "Sentry",
   "Vercel",
